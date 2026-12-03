@@ -1,8 +1,8 @@
 module github.com/rixlhq/work-email-validator/v2
 
-go 1.26.0
+go 1.27
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require golang.org/x/net v0.63.0
 
